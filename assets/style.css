@@ -98,3 +98,17 @@
   .order-section{padding:24px 18px}
   .order-heading h2{font-size:23px}
 }
+
+@media (max-width: 760px) {
+  .site-header nav { flex-wrap: wrap; }
+  .site-header nav a[href="#features"],
+  .site-header nav a[href="./#features"] { display: inline; }
+}
+@media (max-width: 480px) {
+  .site-header nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 6px 12px;
+  }
+}
